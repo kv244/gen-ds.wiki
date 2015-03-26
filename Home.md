@@ -1,17 +1,14 @@
 dynaLoad
-/*******************************************************************
 
 This is a simple key-value (integer-string) store
 Demonstrate loading classes dynamically, serialization,
-interfaces, custom exceptions, testing, logger.
+interfaces, custom exceptions, and to provide codebase for testing and code coverage analysis.
 
 There will be separate engines implementing the operations.
 Engines storage will be different and marked by a magic.
 
 Current main is for testing but will be replaced by shell 
 (taking arguments).
-
-Maybe MT later.
 
 Operations:
 - add value
@@ -37,4 +34,3 @@ Engine should maintain metadata:
 
 Key index should be per engine - eg array cant take -1 but hash can.	
 The shell cannot support multiple active engines but a client application can.	
-*******************************************************************/
